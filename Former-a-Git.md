@@ -1,4 +1,4 @@
-Ajouter Modification: git add
+Ajouter Modification: git add .
 ***
 
 Creer Comit : git commit
